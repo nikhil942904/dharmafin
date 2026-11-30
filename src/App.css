@@ -1,0 +1,828 @@
+/* =========================================
+   1. GLOBAL WEBSITE SETTINGS
+========================================= */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  min-height: 100%;
+  width: 100%;
+}
+
+body {
+  padding-top: 80px;
+  font-family: Arial, sans-serif;
+  background: #ffffff;
+}
+
+.app-container {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.main-content {
+  flex: 1;
+  width: 100%;
+}
+
+
+/* =========================================
+   2. HEADER - FIXED AT TOP
+========================================= */
+
+.header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 80px;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  padding: 10px 6%;
+  background: #000000;
+
+  z-index: 1000;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.2);
+}
+
+/* Logo LEFT */
+
+.logo h2 {
+  color: #ffffff;
+  font-size: 26px;
+}
+
+/* Navigation RIGHT */
+
+.header nav {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 35px;
+  margin-top: 0;
+}
+
+.header nav a {
+  color: rgb(239, 221, 221);
+  text-decoration: none;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.header nav a:hover {
+  color: #20ad0d;
+}
+
+.logo img {
+  width: 190px;
+  height: 65px;
+  object-fit: contain;
+}
+
+
+/* =========================================
+   3. HOME PAGE CSS
+========================================= */
+
+/* Main Home Container */
+
+.home-container {
+  width: 100%;
+  min-height: 80vh;
+  background: #ffffff;
+  padding: 60px 20px;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+  text-align: center;
+}
+
+/* Home Main Heading */
+
+.home-container h1 {
+  color: #198754;
+  font-size: 32px;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+
+/* Home Paragraph */
+
+.home-container p {
+  color: #475569;
+  font-size: 16px;
+  line-height: 1.8;
+  max-width: 900px;
+  margin-bottom: 15px;
+}
+
+/* Home Second Section */
+
+.home-container h2 {
+  width: 100%;
+  background: #171717;
+  color: #20ad0d;
+
+  font-size: 28px;
+  padding: 45px 15px;
+  margin-top: 40px;
+  margin-bottom: 20px;
+}
+
+/* Home Second Paragraph */
+
+.home-container h2 + p {
+  color: #0ea5e9;
+  font-size: 17px;
+  margin-bottom: 15px;
+}
+
+/* Home Button */
+
+.contact-btn {
+  background: blue;
+  color: #ffffff;
+
+  border: 1px solid #ffffff;
+  border-radius: 6px;
+
+  padding: 14px 35px;
+  font-size: 17px;
+  font-weight: bold;
+
+  cursor: pointer;
+  margin-top: 25px;
+  transition: 0.3s;
+}
+
+.contact-btn:hover {
+  background: #198754;
+  border-color: #198754;
+}
+
+/* Trusted Partners Heading */
+
+.home-container h3 {
+  color: #198754;
+  font-size: 22px;
+  margin-top: 35px;
+}
+
+
+
+
+/* =========================================
+   8. FOOTER CSS
+========================================= */
+
+/* Main Footer */
+
+.footer {
+  width: 100%;
+  background: #07549b;
+  color: #ffffff;
+
+  padding: 40px 5% 15px;
+  margin-top: auto;
+}
+
+/* Footer Three Columns */
+
+.footer-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  flex-wrap: wrap;
+
+  gap: 30px;
+}
+
+/* Footer Column */
+
+.footer-box {
+  flex: 1;
+  min-width: 220px;
+
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+/* Footer Headings */
+
+.footer-box h2,
+.footer-box h3 {
+  color: #ffffff;
+  font-size: 22px;
+  margin-bottom: 5px;
+}
+
+/* Footer Paragraph */
+
+.footer-box p {
+  color: #ffffff;
+  font-size: 15px;
+  line-height: 1.7;
+}
+
+/* Footer Links */
+
+.footer-box a {
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 16px;
+}
+
+.footer-box a:hover {
+  color: #20ad0d;
+}
+
+/* Footer Bottom */
+
+.footer-bottom {
+  width: 100%;
+  text-align: center;
+
+  border-top: 1px solid rgba(255,255,255,0.3);
+
+  margin-top: 30px;
+  padding-top: 20px;
+}
+
+/* Footer Bottom Heading */
+
+.footer-bottom h2 {
+  color: #ffffff;
+  font-size: 28px;
+  margin-bottom: 5px;
+}
+
+/* Footer Bottom Paragraph */
+
+.footer-bottom p {
+  color: #ffffff;
+  font-size: 15px;
+}
+
+
+/* =========================================
+   HOME AND FOOTER MOBILE RESPONSIVE
+========================================= */
+
+@media (max-width: 600px) {
+
+  /* Home */
+
+  .home-container {
+    min-height: 70vh;
+    padding: 45px 15px;
+  }
+
+  .home-container h1 {
+    font-size: 26px;
+  }
+
+  .home-container h2 {
+    font-size: 21px;
+    padding: 30px 10px;
+  }
+
+  .home-container p {
+    font-size: 15px;
+  }
+
+  .home-container h3 {
+    font-size: 19px;
+  }
+
+  .contact-btn {
+    font-size: 15px;
+    padding: 12px 25px;
+  }
+
+  /* Footer */
+
+  .footer {
+    padding: 30px 15px 15px;
+  }
+
+  .footer-container {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .footer-box {
+    width: 100%;
+    align-items: center;
+  }
+
+  .footer-bottom h2 {
+    font-size: 22px;
+  }
+
+}
+
+
+
+/* =========================================
+   4. ABOUT PAGE
+========================================= */
+
+.about-container {
+  width: 100%;
+  min-height: 80vh;
+  padding: 35px 8%;
+  background: #f8fafc;
+}
+
+/* About Heading */
+
+.about-heading {
+  text-align: center;
+  margin-bottom: 35px;
+}
+
+.about-heading h1 {
+  color: #172554;
+  font-size: 32px;
+  margin-bottom: 10px;
+}
+
+.about-heading h2 {
+  color: #172554;
+  font-size: 26px;
+  margin-bottom: 12px;
+}
+
+.about-heading p {
+  color: #64748b;
+  font-size: 16px;
+}
+
+/* About Two Column Layout */
+
+.about-content {
+  display: grid;
+  grid-template-columns: 1fr 1.3fr;
+  gap: 50px;
+  align-items: center;
+}
+
+/* About LEFT Side */
+
+.about-left {
+  width: 100%;
+}
+
+.about-image {
+  width: 100%;
+  height: 230px;
+  object-fit: cover;
+  border-radius: 10px;
+  margin-bottom: 30px;
+}
+
+/* Why Choose Us */
+
+.why-choose {
+  padding: 10px 0;
+}
+
+.why-choose h2 {
+  color: #172554;
+  font-size: 22px;
+  margin-bottom: 20px;
+}
+
+.why-choose p {
+  color: #475569;
+  font-size: 16px;
+  margin-bottom: 15px;
+}
+
+/* About RIGHT Side */
+
+.about-right {
+  width: 100%;
+}
+
+.about-right p {
+  color: #334155;
+  font-size: 16px;
+  line-height: 1.8;
+  margin-bottom: 20px;
+}
+
+.about-right strong {
+  color: #172554;
+}
+
+/* About Contact Box */
+
+.about-contact-box {
+  background: #241d1d;
+  color: white;
+  padding: 25px;
+  border-radius: 8px;
+  text-align: center;
+  margin-top: 55px;
+}
+
+.about-contact-box h3 {
+  font-size: 22px;
+  margin-bottom: 15px;
+}
+
+.about-contact-box p {
+  color: white;
+  margin-bottom: 20px;
+}
+
+/* About Contact Button */
+
+.about-contact-btn {
+  display: inline-block;
+  background: transparent;
+  color: white;
+  border: 1px solid #20ad0d;
+  padding: 12px 20px;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.about-contact-btn:hover {
+  background: #20ad0d;
+  color: white;
+}
+
+
+/* =========================================
+   5. SERVICES PAGE
+========================================= */
+
+.services-container {
+  padding: 70px 8%;
+  background: #f8fafc;
+  min-height: 80vh;
+}
+
+/* Services Heading */
+
+.services-heading {
+  text-align: center;
+  margin-bottom: 45px;
+}
+
+.services-heading h1 {
+  font-size: 38px;
+  color: #172554;
+  margin-bottom: 15px;
+}
+
+.services-heading p {
+  color: #64748b;
+  font-size: 18px;
+}
+
+/* Services Grid */
+
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+
+/* Service Cards */
+
+.service-card {
+  background: white;
+  padding: 35px 25px;
+  border-radius: 15px;
+  text-align: center;
+  border: 1px solid #e2e8f0;
+
+  box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+  transition: 0.3s;
+}
+
+.service-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.12);
+}
+
+.service-card h2 {
+  font-size: 40px;
+  margin-bottom: 20px;
+}
+
+.service-card h3 {
+  color: #198754;
+  font-size: 21px;
+  margin-bottom: 15px;
+}
+
+.service-card p {
+  color: #64748b;
+  font-size: 15px;
+  line-height: 1.7;
+}
+
+
+/* =========================================
+   6. CONTACT PAGE
+========================================= */
+
+.contact {
+  max-width: 500px;
+  margin: 40px auto;
+  padding: 25px;
+
+  box-shadow: 0 0 10px gray;
+  border-radius: 10px;
+}
+
+.contact form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.contact input,
+.contact textarea {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+.contact button {
+  background: green;
+  color: white;
+  padding: 12px;
+  border: none;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+.contact button:hover {
+  background: #145c32;
+}
+
+
+/* =========================================
+   7. BLOGS PAGE
+========================================= */
+
+.blogs-container {
+  display: block;
+  width: 100%;
+  min-height: 75vh;
+  padding: 60px 8%;
+  background: #f8fafc;
+}
+
+/* Blogs Heading */
+
+.blogs-heading {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.blogs-heading h1 {
+  font-size: 38px;
+  color: #172554;
+  margin-bottom: 15px;
+}
+
+.blogs-heading p {
+  color: #64748b;
+  font-size: 17px;
+  line-height: 1.6;
+}
+
+/* Blogs Grid */
+
+.blogs-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 25px;
+  width: 100%;
+}
+
+/* Blog Card */
+
+.blog-card {
+  display: block;
+  background: white;
+  border-radius: 12px;
+  overflow: hidden;
+
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+  transition: 0.3s;
+}
+
+.blog-card:hover {
+  transform: translateY(-7px);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+
+/* Blog Image */
+
+.blog-card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  display: block;
+}
+
+/* Blog Content */
+
+.blog-content {
+  padding: 22px;
+}
+
+.blog-category {
+  color: #198754;
+  font-weight: bold;
+  font-size: 14px;
+}
+
+.blog-content h2 {
+  color: #172554;
+  font-size: 21px;
+  margin: 15px 0;
+}
+
+.blog-content small {
+  color: #999999;
+}
+
+.blog-content p {
+  color: #64748b;
+  line-height: 1.6;
+  margin: 15px 0;
+}
+
+/* Read More Button */
+
+.blog-content button {
+  background: #198754;
+  color: white;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 15px;
+}
+
+.blog-content button:hover {
+  background: #145c32;
+}
+
+
+
+/* =========================================
+   9. TABLET RESPONSIVE DESIGN
+========================================= */
+
+@media (max-width: 900px) {
+
+  /* Services */
+
+  .services-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  /* Blogs */
+
+  .blogs-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  /* About */
+
+  .about-content {
+    grid-template-columns: 1fr 1fr;
+    gap: 25px;
+  }
+
+}
+
+
+/* =========================================
+   10. MOBILE RESPONSIVE DESIGN
+========================================= */
+
+@media (max-width: 600px) {
+
+  /* Header */
+
+  .header {
+    height: auto;
+    min-height: 80px;
+    flex-direction: column;
+    gap: 12px;
+    padding: 12px;
+  }
+
+  /* Logo */
+
+  .logo h2 {
+    font-size: 22px;
+  }
+
+  /* Navigation */
+
+  .header nav {
+    gap: 15px;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .header nav a {
+    font-size: 15px;
+  }
+
+  /* Body Spacing */
+
+  body {
+    padding-top: 120px;
+  }
+
+  /* About Page */
+
+  .about-container {
+    padding: 30px 5%;
+  }
+
+  .about-content {
+    grid-template-columns: 1fr;
+    gap: 25px;
+  }
+
+  .about-heading h1 {
+    font-size: 27px;
+  }
+
+  .about-heading h2 {
+    font-size: 22px;
+  }
+
+  .about-image {
+    height: 200px;
+  }
+
+  .about-contact-box {
+    margin-top: 30px;
+  }
+
+  /* Services */
+
+  .services-grid {
+    grid-template-columns: 1fr;
+  }
+
+  /* Blogs */
+
+  .blogs-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .blogs-container {
+    padding: 40px 5%;
+  }
+
+  .blogs-heading h1 {
+    font-size: 30px;
+  }
+
+  /* Contact */
+
+  .contact {
+    margin: 25px 15px;
+  }
+
+  /* Footer */
+
+  .footer-container {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+}
